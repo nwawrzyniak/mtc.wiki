@@ -10,3 +10,4 @@ to
 `listenHostHttp (app db) port "127.0.0.1" \_ ->` 
 to 
 `listenHttp (app db) port \_ ->`
+3. Rebuild the program and run it.
