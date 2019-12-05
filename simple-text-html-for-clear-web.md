@@ -10,4 +10,4 @@ to
 `listenHostHttp (app db) port "127.0.0.1" \_ ->` 
 to 
 `listenHttp (app db) port \_ ->`
-3. Rebuild the program and run it.
+3. Rebuild the program and run it. You can use `./build.sh` and `./run.sh` for this. If you're lazy you can also use `./full_run.sh`.
