@@ -18,4 +18,4 @@ to
 
 `listenHttp (app db) port \_ ->`
 
-3) Rebuild the program and run it. You can use `./build.sh` and `./run.sh` for this. If you're lazy you can also use `./full_run.sh`.
+3) Rebuild the program.
