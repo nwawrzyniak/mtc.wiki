@@ -1,1 +1,1 @@
-Welcome to the simple-text-html wiki!
+Welcome to the mtc wiki!
