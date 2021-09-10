@@ -1,4 +1,4 @@
-The simple-text-html server is preconfigured to run only through the "Tor" network.
+The mtc server is preconfigured to run only through the "Tor" network.
 
 If you want to use this server through the clear web or in a local network you should do the following:
 
